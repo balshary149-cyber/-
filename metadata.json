@@ -1,0 +1,6 @@
+{
+  "name": "حروف النور",
+  "description": "تطبيق تعليمي تفاعلي مميز للأطفال لتعلم الحروف العربية، طريقة نطقها، كتابتها بالتتبع، بالإضافة إلى ألعاب تعليمية ممتعة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
